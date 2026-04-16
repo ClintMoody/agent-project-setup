@@ -1,0 +1,39 @@
+# [Section Name] Rules
+
+**Applies to:** `[path pattern — e.g., src/components/**, app/api/**]`
+
+> Agent: Read this file before working on anything in the paths above.
+
+---
+
+## Conventions
+
+<!-- How things are structured and named in this section -->
+
+- [e.g., "Component files are PascalCase. Utility files are camelCase."]
+- [e.g., "API routes return { data, error } — never throw, always return"]
+- [e.g., "All database queries go through the service layer, never directly in route handlers"]
+
+## Patterns to Use
+
+<!-- Approaches that are correct for this section -->
+
+- [e.g., "Use React Query for all data fetching — no useEffect + fetch"]
+- [e.g., "Use Zod for all input validation"]
+- [e.g., "Error boundaries wrap every page component"]
+
+## Patterns to Avoid
+
+<!-- Approaches that are wrong for this section, regardless of how reasonable they seem -->
+
+- [e.g., "No inline styles — CSS modules only"]
+- [e.g., "No direct DOM manipulation — use React state"]
+- [e.g., "No raw SQL — use the query builder"]
+
+## Key Files
+<!-- Agent fills this in as the codebase grows. Start with any known important files. -->
+
+- `[path]` — [what it does]
+
+## Notes
+<!-- Anything else the agent needs to know about this section -->

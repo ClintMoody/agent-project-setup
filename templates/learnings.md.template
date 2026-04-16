@@ -1,0 +1,24 @@
+# Project Learnings
+
+A running log of errors, unexpected behavior, and fixes.
+
+> Agent: Add an entry here every time you fix a non-trivial bug or discover something unexpected.
+> Future sessions read this file first — it prevents you from making the same mistake twice.
+
+---
+
+## Entry Format
+
+```
+### [DATE] — [Brief description of the problem]
+**Symptom:** [What the error or unexpected behavior looked like]
+**Root cause:** [Why it happened]
+**Fix:** [What resolved it]
+**Prevention:** [What to do or not do in the future to avoid this]
+```
+
+---
+
+## Entries
+
+_(none yet — entries will be added here as the project is built)_

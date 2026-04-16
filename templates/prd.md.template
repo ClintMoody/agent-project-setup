@@ -1,0 +1,72 @@
+# Product Requirements Document
+
+**Project:** [PROJECT_NAME]
+**Created:** [DATE]
+**Last updated:** [DATE]
+
+---
+
+## Overview
+[One paragraph: what this project does and why it exists]
+
+## Users
+**Primary users:** [Who they are]
+**Technical level:** [Non-technical / Technical / Mixed]
+**User roles:**
+- [Role 1]: [What they can do]
+- [Role 2]: [What they can do]
+
+## Scale Target
+**Expected users at launch:** [NUMBER]
+**Simultaneous users at peak:** [NUMBER]
+**Data volume:** [e.g., "~10K records/day"]
+
+## Core Features
+In priority order. Check off as implemented.
+
+- [ ] **[Feature 1]** — [One-line description]
+- [ ] **[Feature 2]** — [One-line description]
+- [ ] **[Feature 3]** — [One-line description]
+
+## Out of Scope (v1)
+These features will NOT be built in the first version:
+- [Feature]: [Reason it's deferred]
+- [Feature]: [Reason it's deferred]
+
+## Tech Stack
+- **Language:** [e.g., TypeScript]
+- **Framework:** [e.g., Next.js 14]
+- **Database:** [e.g., PostgreSQL via Supabase]
+- **Hosting:** [e.g., Vercel]
+- **Auth:** [e.g., Clerk]
+- **Other:** [List anything else]
+
+## Integrations
+- [Service]: [What it's used for, whether required for launch]
+
+## Success Criteria
+The project succeeds when:
+- [ ] [Measurable outcome 1]
+- [ ] [Measurable outcome 2]
+- [ ] [Measurable outcome 3]
+
+## Implementation Phases
+
+### Phase 1 — MVP
+Goal: [One sentence]
+Features: [List from Core Features above]
+
+### Phase 2 — [Name]
+Goal: [One sentence]
+Features: [List]
+
+### Phase 3 — [Name]
+Goal: [One sentence]
+Features: [List]
+
+## Key Decisions
+Record design decisions here as they're made.
+
+| Decision | Choice | Rationale |
+|----------|--------|-----------|
+| [Decision] | [What was chosen] | [Why] |

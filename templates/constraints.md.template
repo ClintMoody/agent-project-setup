@@ -1,0 +1,50 @@
+# Constraints — What the Agent Must NOT Do
+
+> This file is as important as the PRD. Agents are biased toward action — they will implement
+> anything positive instructions don't explicitly prohibit. Read this before every task.
+
+---
+
+## Design
+<!-- Be specific. "Use good design" is useless. "Do not use the default Tailwind blue/purple palette" is actionable. -->
+
+- [ ] Do not use [SPECIFIC COLOR/FONT/PATTERN] — [why]
+- [ ] Do not implement dark mode unless explicitly asked
+- [ ] Do not modify the layout of [specific component] without asking first
+
+## Architecture
+<!-- Patterns, structures, and approaches that must not be used -->
+
+- [ ] Do not use [PATTERN] — use [ALTERNATIVE] instead
+- [ ] Do not split the codebase beyond what's in the current file structure without asking
+- [ ] Do not introduce a new layer of abstraction without discussing it first
+
+## Dependencies
+<!-- Libraries, packages, services that must not be added -->
+
+- [ ] Do not add any npm/pip/gem package not listed in the PRD without asking first
+- [ ] Do not replace [EXISTING_LIBRARY] with another library without explicit instruction
+- [ ] Do not use [SPECIFIC_LIBRARY] — [reason: security issue, license conflict, etc.]
+
+## Scope
+<!-- Features and behaviors that are explicitly out of scope -->
+
+- [ ] Do not implement [FEATURE] — deferred to Phase 2
+- [ ] Do not build admin functionality unless explicitly requested
+- [ ] Do not add analytics or tracking unless it's in the PRD
+
+## Data and Security
+<!-- Data handling constraints -->
+
+- [ ] Do not log [TYPE_OF_DATA] — it may contain PII
+- [ ] Do not store credentials in environment variables named [PATTERN] — use [CORRECT_APPROACH]
+- [ ] Do not expose [ENDPOINT/DATA] without authentication
+
+## Agent Behavior
+<!-- How the agent must behave regardless of what seems logical -->
+
+- [ ] Do not commit without running the test suite
+- [ ] Do not push to main directly — create a branch
+- [ ] Do not refactor code outside the scope of the current task
+- [ ] Do not "improve" things that aren't broken while fixing something else
+- [ ] Do not implement features not in the PRD without asking first — even if they seem obviously useful

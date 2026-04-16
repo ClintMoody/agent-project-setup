@@ -1,0 +1,46 @@
+# Project Progress
+
+**Last updated:** [DATE]
+
+> Agent: Update this file after completing any feature. Check it before starting any task.
+
+---
+
+## Completed
+<!-- Agent: move items here from Pending when done. Include date and brief note. -->
+
+<!-- Example:
+- [x] **User authentication** — 2026-04-10 — Email/password + JWT. Refresh tokens stored in httpOnly cookies.
+-->
+
+_(none yet)_
+
+---
+
+## In Progress
+<!-- Agent: move items here from Pending when you start working on them. -->
+
+_(none yet)_
+
+---
+
+## Pending
+<!-- Pre-populated from PRD Phase 1 features. Agent works through these in order unless instructed otherwise. -->
+
+- [ ] **[Feature 1]** — [From PRD]
+- [ ] **[Feature 2]** — [From PRD]
+- [ ] **[Feature 3]** — [From PRD]
+
+---
+
+## Blocked
+<!-- Agent: list items here when you cannot proceed. Include what is blocking and what's needed to unblock. -->
+
+_(none)_
+
+---
+
+## Phase 2 (not started)
+<!-- Features from PRD Phase 2. Don't work on these until Phase 1 is complete. -->
+
+- [ ] **[Feature]**

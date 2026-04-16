@@ -1,0 +1,72 @@
+# [Project Name] — Agent Instructions
+
+<!--
+  INSTRUCTIONS FOR FILLING THIS IN:
+  - Delete comments like this one before using
+  - Only include what the agent does NOT already know
+  - Do NOT describe the file structure (the agent can read it)
+  - This is a LIVING DOCUMENT — add to it as you work
+  - It stays in context for the entire session, so keep it relevant
+-->
+
+## Project Overview
+<!-- One sentence. What does this project do? -->
+[PROJECT_OVERVIEW]
+
+## Required Reading
+Read these files before starting any task.
+
+- [docs/prd.md](docs/prd.md) — Product requirements and implementation phases
+- [docs/constraints.md](docs/constraints.md) — What you must NOT do
+- [docs/progress.md](docs/progress.md) — What is done vs. pending
+- [docs/learnings.md](docs/learnings.md) — Known issues and fixes
+
+## Path-Specific Rules
+<!-- Link one file per major component of the codebase -->
+- [docs/rules/frontend.md](docs/rules/frontend.md) — Rules for `src/components/`, `src/pages/`, `app/`
+- [docs/rules/api.md](docs/rules/api.md) — Rules for `src/api/`, `app/api/`
+<!-- Add more as needed -->
+
+## Tech Stack
+<!-- Only non-obvious details. The agent knows what React is — tell it how YOU use React. -->
+- Language: [LANGUAGE]
+- Framework: [FRAMEWORK]
+- Database: [DATABASE]
+- Hosting: [HOSTING]
+- [Any specific conventions for your stack]
+
+## Coding Conventions
+<!-- Only things the agent won't infer from the code -->
+- [e.g., "Use named exports only, no default exports"]
+- [e.g., "All async functions use try/catch — never .catch()"]
+- [e.g., "CSS modules only — no inline styles"]
+
+## Mandatory Behaviors
+- After completing any feature: update `docs/progress.md`
+- After fixing any non-trivial bug: add an entry to `docs/learnings.md`
+- Before starting any task: check `docs/progress.md` — do not re-implement completed work
+- Commit after every completed feature: `feat|fix|refactor|test|docs(scope): description`
+- Before committing: run the test suite
+- Do not add dependencies not listed in the PRD without asking first
+
+## Issue Tracking
+<!-- Choose one and fill in -->
+<!-- Option A: GitHub Issues -->
+Use GitHub Issues for all bugs and design decisions. Label bugs as `bug`, enhancements as `enhancement`.
+Reference issue numbers in commit messages: `fix: resolve login timeout (#12)`
+
+<!-- Option B: Notion/Trello MCP -->
+<!-- Use the [Notion/Trello] MCP to create a card for every bug and unexpected behavior. -->
+
+## What NOT To Do
+See [docs/constraints.md](docs/constraints.md) for the full list.
+**Never implement features not in the PRD without asking first.**
+
+## Agents Available
+<!-- List any specialized agents configured for this project -->
+<!-- - Commit agent: runs pre-checks and creates conventional commits -->
+<!-- - Verification agent: browser testing via [tool] -->
+
+## MCPs Connected
+<!-- List MCP connections active for this project -->
+<!-- - [Service] MCP: [what it's used for] -->
